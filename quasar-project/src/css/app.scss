@@ -1,1 +1,77 @@
-// app global css
+// Global Soft-Charcoal Monochrome Styles — Fin Kyokushin Karate
+
+html {
+  scroll-behavior: smooth;
+  background-color: $dark-page;
+  color: $fk-offwhite;
+}
+
+body {
+  background-color: $dark-page;
+  color: $fk-offwhite;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.fk-container {
+  width: 100%;
+  max-width: $fk-max-width;
+  margin: 0 auto;
+}
+
+.fk-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: $fk-muted;
+}
+
+.fk-section-title {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: $fk-white;
+}
+
+.fk-surface-card {
+  background: $fk-surface;
+  border: 1px solid $fk-border;
+  border-radius: $fk-radius;
+}
+
+.fk-anchor {
+  scroll-margin-top: 76px;
+}
+
+.fk-btn-primary {
+  background: $fk-white;
+  color: $fk-black;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border-radius: 4px;
+}
+
+.fk-btn-outline {
+  border: 1px solid $fk-border-strong;
+  color: $fk-white;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-radius: 4px;
+}
+
+.fk-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: $fk-white;
+}
+
+.fk-mono-photo {
+  filter: grayscale(100%) contrast(1.04) brightness(1.03);
+  display: block;
+}
+
+::selection {
+  background: $fk-white;
+  color: $fk-black;
+}
